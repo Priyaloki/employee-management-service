@@ -1,0 +1,10 @@
+2026-07-19 11:21:34.817588+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select * from employees\000d\000a\000d\000ainsert [*]into employees values(1,'CSE', 'Priya', 700000)"; SQL statement:
+select * from employees
+
+insert into employees values(1,'CSE', 'Priya', 700000) [42000-232]
+2026-07-19 11:22:00.482270+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select * from employees\000d\000a\000d\000ainsert [*]into employees values(1,'CSE', 'Priya', 700000)"; SQL statement:
+select * from employees
+
+insert into employees values(1,'CSE', 'Priya', 700000) [42000-232]
